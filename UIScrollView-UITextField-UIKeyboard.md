@@ -1,4 +1,6 @@
-## `UIScrollView` height with UIKeyboard
+## UIScrollView Height
+
+Adjusting the height of a `UIScrollView` in response to a `UITextField` initiating `UIKeyboard` focus
 
 - [https://www.raywenderlich.com/122139/uiscrollview-tutorial](https://www.raywenderlich.com/122139/uiscrollview-tutorial)
 
