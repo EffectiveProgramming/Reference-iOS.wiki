@@ -1,4 +1,4 @@
-## Examples of changing the `UIScrollView` height when the keyboard comes up
+## `UIScrollView` height with UIKeyboard
 
 - [https://www.raywenderlich.com/122139/uiscrollview-tutorial](https://www.raywenderlich.com/122139/uiscrollview-tutorial)
 
