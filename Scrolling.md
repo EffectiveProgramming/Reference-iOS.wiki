@@ -1,4 +1,4 @@
-## Updating Height
+## Keyboard Handling
 
 Adjusting the height of a `UIScrollView` in response to a `UITextField` initiating `UIKeyboard` focus
 
