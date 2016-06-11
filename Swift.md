@@ -1,4 +1,6 @@
-# How do I fallthrough a ```switch``` statement?
+# Switch
+
+How do I fallthrough a ```switch``` statement?
 
 - explicitly use the `fallthrough` keyword
 
