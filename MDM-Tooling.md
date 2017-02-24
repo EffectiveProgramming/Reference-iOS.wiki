@@ -10,6 +10,6 @@ Allow pairing to computers for content sync (related to using an MDM tool)
 
 - [ios-device-controls/](http://isecurity-blog.com/ios-device-controls/​)
 
-Regarding MDM capability, this link also refers to "pairing with non configurator hosts" - 
+Regarding MDM capability, this link also refers to "pairing with non configurator hosts"
 
 - [a-quick-list-of-ios-functionality-restrictions](http://krypted.com/iphone/a-quick-list-of-ios-functionality-restrictions/)
